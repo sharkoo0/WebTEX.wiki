@@ -1,0 +1,1 @@
+![domain_model](https://user-images.githubusercontent.com/56196244/121820871-be536400-cc9d-11eb-9a2a-87b900e136dd.jpg)
