@@ -7,12 +7,12 @@ Welcome to the WebTEX wiki!
 
 ## Wiki Pages:
 
-- [Domain model](https://github.com/sharkoo0/WebTEX/wiki/Domain-model)
-
-- [Front end and Back end architecture](https://github.com/sharkoo0/WebTEX/wiki/Front-end-and-Back-end-architecture)
-
 - [About Personal Cloud (in Bulgarian)](https://github.com/sharkoo0/WebTEX/wiki/About-Personal-Cloud)
+
+- [How Personal Cloud works? (in Bulgarian)](https://github.com/sharkoo0/WebTEX/wiki/How-Personal-Cloud-works%3F)
 
 - [Use case model](https://github.com/sharkoo0/WebTEX/wiki/Use-case-model)
 
-- [How Personal Cloud works? (in Bulgarian)](https://github.com/sharkoo0/WebTEX/wiki/How-Personal-Cloud-works%3F)
+- [Front end and Back end architecture](https://github.com/sharkoo0/WebTEX/wiki/Front-end-and-Back-end-architecture)
+
+- [Domain model](https://github.com/sharkoo0/WebTEX/wiki/Domain-model)
