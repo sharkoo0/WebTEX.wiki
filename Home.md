@@ -11,8 +11,8 @@ Welcome to the WebTEX wiki!
 
 - [Front end and Back end architecture](https://github.com/sharkoo0/WebTEX/wiki/Front-end-and-Back-end-architecture)
 
-- [Personal Cloud(in Bulgarian)](https://github.com/sharkoo0/WebTEX/wiki/Personal-Cloud)
+- [Personal Cloud (in Bulgarian)](https://github.com/sharkoo0/WebTEX/wiki/Personal-Cloud)
 
 - [Use case model](https://github.com/sharkoo0/WebTEX/wiki/Use-case-model)
 
-- [Как работи Personal Cloud?](https://github.com/sharkoo0/WebTEX/wiki/%D0%9A%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B8-Personal-Cloud%3F)
+- [How Personal Cloud works? (in Bulgarian)](https://github.com/sharkoo0/WebTEX/wiki/How-Personal-Cloud-works%3F)
